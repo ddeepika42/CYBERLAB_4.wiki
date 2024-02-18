@@ -71,3 +71,11 @@ EXIF (Exchangeable Image File Format) data is a standard for storing metadata in
 ## 3.Use NMAP NSE to find all subdomains of the website.
 All the nse scripts are loacated in /usr/share/nmap/scripts
 
+![image](https://github.com/ddeepika42/CYBERLAB_4/assets/59677495/675f75d1-ff59-4675-b956-8eaa39528d47)
+
+## 4.Perform a vulnerability scan on the target host using NMAP NSE.
+The command nmap -sV --script=vuln is used to perform a service version scan (-sV) and run vulnerability detection scripts (--script=vuln) against the discovered services.
+
+![image](https://github.com/ddeepika42/CYBERLAB_4/assets/59677495/807946be-11d4-4ca1-88a3-80af0e8a19ae)
+
+
